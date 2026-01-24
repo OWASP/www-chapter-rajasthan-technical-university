@@ -31,9 +31,7 @@ To stay updated, follow us on linkedin: https://www.linkedin.com/groups/10164131
 
 Next Meeting/Event <!-- You should keep this section as it will populate your meetup events -->
 ---------------------
-{% include chapter_events.html group=page.meetup-group %}
-
-### 2. Web Hacking - 17,18 November 2025  
+{% include chapter_events.html group=page.meetup-group %} 
 
 ## Previous Meetings
 
@@ -51,3 +49,13 @@ This was an introductory session focused mainly on one objective - Foster a cybe
 
 Other than that we introduced students with cybersecurity basics, it's domains and OWASP's role in it.
 
+### 2. Web Hacking - 17,18 November 2025  
+
+![web_hacking_poster](/assets/images/web_hacking_poster.jpeg)
+
+This was a 2 day practical workshop on web security.
+
+**Day 1:** Explained Basics of internet, websites, hosting and web development technologies with web proxies like burpsuite. Finally showing a DDOS attack on our website.
+**Day 2:** Pracical web attacks like XSS, Broken Authentication and File upload vulnerabilites on lab environments.
+
+This session was focused on teaching college students how web vulnerabilites looks like in real life plus, how to secure them. Moreover, we taught how one they pursue a carrer in bug bounty and web security domains.
